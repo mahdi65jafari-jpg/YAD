@@ -33,7 +33,8 @@ Important limitations:
 
 ## Technical specifications — still awaiting supplier/batch verification
 The following details must be populated from the current supplier datasheet, packaging label, written confirmation, or physical sample before publication as definitive product specifications:
-- Confirmation that the imported batch is the Wedge Anchor / Klipsli Dübel shown in the catalog
+- Imported product identity: user confirmed that the imported M10×90 item is the MAY DÜBEL Wedge Anchor / Klipsli Dübel variant with nut and washer, matching the catalog illustration.
+- Physical sample or batch-label inspection is still recommended before treating material, coating, dimensions, and performance claims as independently verified.
 - Exact anchor construction and component materials
 - Nominal diameter and overall length measurement convention
 - Thread pitch and usable threaded length
@@ -62,4 +63,4 @@ Do not infer a 4.8 grade, hot-dip galvanizing, coating thickness, standard, orig
 - Provide product inquiry/contact and order/checkout actions once payment and shipping integrations are selected.
 
 ## Publication gate
-The supplier catalog can support a clearly attributed preliminary specification entry for the matching Wedge Anchor variant, subject to batch confirmation. Do not publish unqualified load-capacity or certification claims, nor claim that the storefront has been implemented. This record captures confirmed commercial inputs and reviewed supplier-catalog information; it does not mean the storefront has been implemented.
+The user has confirmed that the imported product matches the catalog's Wedge Anchor / Klipsli Dübel variant with nut and washer. The catalog can therefore be used as the preliminary product-family reference. Physical sample/batch-label checks are still required for material, coating, dimensions, certifications, and performance claims. Do not publish unqualified load-capacity or certification claims, nor claim that the storefront has been implemented. This record captures confirmed commercial inputs and reviewed supplier-catalog information; it does not mean the storefront has been implemented.
