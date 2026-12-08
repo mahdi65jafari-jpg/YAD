@@ -3,6 +3,13 @@
 ## Decision
 The YAD Bolt online store will publicly display both retail and wholesale prices for products. Customers should not need to sign in or request a quote merely to see the standard published prices.
 
+## User-provided initial unit prices
+The user has supplied the following initial prices, each **per individual piece**:
+- Wholesale: **1,150,000 IRR per piece** (115,000 toman).
+- Retail: **1,250,000 IRR per piece** (125,000 toman).
+
+These are user-provided price inputs, not independently verified cost-based prices. Before publishing, confirm the exact SKU/size/specification to which they apply, the wholesale minimum quantity or tier threshold, and whether the prices include applicable taxes or other charges. Do not apply these prices automatically to every YAD Bolt SKU.
+
 ## Scope
 - Product pages display the retail unit price and wholesale price tiers.
 - Wholesale tiers are based on configurable quantity thresholds; thresholds and prices are managed by authorized staff.
@@ -29,4 +36,4 @@ The YAD Bolt online store will publicly display both retail and wholesale prices
 
 ## Out of scope for this decision
 - Final payment gateway, tax treatment, shipping carrier integrations, and customer-specific negotiated pricing rules remain to be specified.
-- This document records requirements only; it does not mean the storefront has been implemented or prices have been published.
+- This document records requirements and user-provided price inputs only; it does not mean the storefront has been implemented or prices have been published.
