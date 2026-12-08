@@ -3,6 +3,7 @@ import SwiftUI
 import AlarmKit
 import ActivityKit
 import AVFoundation
+import Observation
 
 struct YADAlarm: Identifiable, Codable, Hashable {
     var id: UUID = UUID()
@@ -153,6 +154,8 @@ final class AlarmStore {
         )
 
         do {
+            // Replace any prior registration for this persistent alarm ID.
+            try? manager.cancel(id: alarm.id)
             try await manager.schedule(id: alarm.id, configuration: configuration)
             statusMessage = "آلارم «\(alarm.title)» با موفقیت زمان‌بندی شد."
         } catch {
