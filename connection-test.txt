@@ -1,0 +1,3 @@
+YAD GitHub connection test
+Created: 2026-12-09
+Purpose: verify ChatGPT GitHub write access.
