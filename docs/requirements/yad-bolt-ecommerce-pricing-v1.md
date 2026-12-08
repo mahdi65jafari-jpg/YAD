@@ -3,16 +3,16 @@
 ## Decision
 The YAD Bolt online store will publicly display both retail and wholesale prices for products. Customers should not need to sign in or request a quote merely to see the standard published prices.
 
-## User-provided initial unit prices
-The user has supplied the following initial prices, each **per individual piece**:
+## Confirmed product and user-provided prices
+The user confirmed that the following prices apply specifically to **M10×90 anchor bolts**, per individual piece:
 - Wholesale: **1,150,000 IRR per piece** (115,000 toman), applicable to orders of **2,000 pieces or more**.
 - Retail: **1,250,000 IRR per piece** (125,000 toman).
 
-These are user-provided price inputs, not independently verified cost-based prices. Before publishing, confirm the exact SKU/size/specification to which they apply and whether the prices include applicable taxes or other charges. Do not apply these prices automatically to every YAD Bolt SKU.
+These are user-provided price inputs, not independently verified cost-based prices. Do not apply these prices to other sizes or SKUs. Before publishing, confirm whether the prices include applicable taxes or other charges.
 
 ## Scope
 - Product pages display the retail unit price and wholesale price tiers.
-- Wholesale price of 1,150,000 IRR per piece applies when the eligible order quantity reaches at least 2,000 pieces; below that threshold, the retail price applies unless another approved tier is configured.
+- For SKU M10×90, the wholesale price of 1,150,000 IRR per piece applies when the eligible order quantity reaches at least 2,000 pieces; below that threshold, the retail price of 1,250,000 IRR per piece applies unless another approved tier is configured.
 - The applicable price is recalculated from the quantity selected in the cart or order.
 - The store clearly labels the unit of sale (each, pack, box, or carton) and the quantity included in each sales unit.
 - Prices, stock status, and minimum order quantities are maintained per SKU/size/specification.
@@ -23,8 +23,8 @@ These are user-provided price inputs, not independently verified cost-based pric
 - If a customer qualifies for a negotiated price, the system may support a separately approved customer-specific price in a later release. The public retail and wholesale prices remain visible.
 
 ## Wholesale price presentation
-- Show a clear quantity-price table on each eligible product page.
-- Show the minimum quantity required for each tier: 2,000 pieces for the supplied wholesale price.
+- Show a clear quantity-price table on the M10×90 product page.
+- Show the minimum quantity required for the wholesale price: 2,000 pieces.
 - Apply the correct tier consistently in cart, checkout, quotation, and order records.
 - Do not imply that a wholesale price applies below its stated minimum quantity.
 
